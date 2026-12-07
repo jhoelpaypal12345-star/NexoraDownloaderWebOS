@@ -1,0 +1,6 @@
+{
+  "name": "com.nexora.downloader.service",
+  "version": "1.0.0",
+  "description": "Nexora Downloader background Node.js service for LG webOS TV",
+  "main": "nexora_service.js"
+}

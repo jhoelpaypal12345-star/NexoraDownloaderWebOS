@@ -1,0 +1,9 @@
+{
+  "name": "nexora-downloader-webos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexora Downloader for LG webOS TV (.ipk)",
+  "scripts": {
+    "build:ipk": "ares-package app service -o dist"
+  }
+}

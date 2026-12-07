@@ -1,0 +1,17 @@
+{
+  "id": "com.nexora.downloader",
+  "version": "1.0.0",
+  "vendor": "Nexora",
+  "type": "web",
+  "main": "index.html",
+  "title": "Nexora Downloader",
+  "appDescription": "Descargador moderno y privado para LG webOS TV con soporte para códigos AFTVnews y enlaces directos.",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "splashBackground": "splash.png",
+  "bgColor": "#F3F7FD",
+  "iconColor": "#1D5BFF",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "requiredMemory": 40
+}

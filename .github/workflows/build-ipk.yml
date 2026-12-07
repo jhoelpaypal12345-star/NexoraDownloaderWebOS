@@ -1,0 +1,36 @@
+name: Build LG webOS IPK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ipk:
+    name: Package Nexora Downloader (.ipk)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install LG webOS CLI (@webos-tools/cli)
+        run: npm install -g @webos-tools/cli
+
+      - name: Package .ipk (App + JS Service)
+        run: |
+          mkdir -p dist
+          ares-package app service -o dist
+          ls -lh dist/
+
+      - name: Upload LG webOS IPK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NexoraDownloader-webOS-v1.0.0-ipk
+          path: dist/*.ipk
+          if-no-files-found: error

@@ -1,0 +1,9 @@
+{
+  "id": "com.nexora.downloader.service",
+  "description": "Nexora Downloader Engine Service",
+  "services": [
+    {
+      "name": "com.nexora.downloader.service"
+    }
+  ]
+}
